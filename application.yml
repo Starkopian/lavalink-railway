@@ -21,6 +21,7 @@ plugins:
       - TVHTML5EMBEDDED
     oauth:
       enabled: true
+      refreshToken: "1//06N8VlGFbJ5OTCgYIARAAGAYSNwF-L9Irz7pNrBG-6c_YZ9xDiaGPy65hF-80FH-gJBUPnVb-OCLMj9sUWWATwgki2BD3NAuv-TM"
 
 logging:
   level:
